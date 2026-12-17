@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Order | Scoopia</title>
+  <meta name="description" content="Order Scoopia ice cream or ask us anything. Send your order on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading" data-page="contact">
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <svg viewBox="0 0 120 200" width="120" aria-hidden="true">
+      <path d="M26 96 L94 96 L60 192Z" fill="#e0a458"/>
+      <circle class="ls" cx="60" cy="86" r="30" fill="#fff0d6"/>
+      <circle class="ls" cx="60" cy="56" r="26" fill="#ff7aa0"/>
+      <circle class="ls" cx="60" cy="30" r="21" fill="#6b3a24"/>
+    </svg>
+    <p>Scooping happiness...</p>
+  </div>
+
+  <header id="site-header"></header>
+
+  <section class="page-hero">
+    <div class="sprinkles"></div>
+    <p class="eyebrow">Contact</p>
+    <h1>Let us <em>scoop</em> for you</h1>
+    <p>Send your order or ask us anything.</p>
+  </section>
+
+  <section class="contact">
+    <div class="contact-info reveal">
+      <h2>Get in touch</h2>
+      <ul class="contact-list">
+        <li><span>&#128222;</span><div><b>Phone / WhatsApp</b><br><a href="tel:+923712345930">0371-2345930</a></div></li>
+        <li><span>&#9993;</span><div><b>Email</b><br><a href="mailto:hasaniqbal2310@gmail.com">hasaniqbal2310@gmail.com</a></div></li>
+        <li><span>&#128205;</span><div><b>Location</b><br>Karachi, Pakistan</div></li>
+        <li><span>&#128337;</span><div><b>Hours</b><br>Every day, 12 PM - 11 PM</div></li>
+      </ul>
+      <div class="cart-box"><b>Your cart</b><pre id="cartPreview"></pre></div>
+    </div>
+
+    <form class="order-form reveal" id="orderForm">
+      <h3>Send your order</h3>
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="tel" name="phone" placeholder="Phone number" required>
+      <input type="text" name="address" placeholder="Delivery address" required>
+      <textarea name="note" rows="3" placeholder="Anything else? (optional)"></textarea>
+      <button type="submit" class="btn">Send on WhatsApp</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </section>
+
+  <section class="faq">
+    <div class="section-head reveal"><p class="eyebrow">FAQ</p><h2>Quick <em>answers</em></h2></div>
+    <div class="faq-list reveal">
+      <details><summary>How do I order?</summary><p>Add flavors to your cart, then press "Order on WhatsApp". Your order message is ready to send.</p></details>
+      <details><summary>Do you deliver?</summary><p>Yes, we deliver in selected areas. Write your address in the order and we will confirm.</p></details>
+      <details><summary>Can I order for a party?</summary><p>Of course. Tell us the number of guests and flavors in the note and we will arrange a party pack.</p></details>
+      <details><summary>Do you have allergy information?</summary><p>Some flavors contain nuts, milk or cookies. Please ask us before ordering if you have any allergy.</p></details>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

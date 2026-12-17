@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scoopia | Handcrafted Ice Cream</title>
+  <meta name="description" content="Scoopia - handcrafted ice cream with bold flavors. Explore our flavors and order your favorite scoop.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading" data-page="home">
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <svg viewBox="0 0 120 200" width="120" aria-hidden="true">
+      <path d="M26 96 L94 96 L60 192Z" fill="#e0a458"/>
+      <circle class="ls" cx="60" cy="86" r="30" fill="#fff0d6"/>
+      <circle class="ls" cx="60" cy="56" r="26" fill="#ff7aa0"/>
+      <circle class="ls" cx="60" cy="30" r="21" fill="#6b3a24"/>
+    </svg>
+    <p>Scooping happiness...</p>
+  </div>
+
+  <header id="site-header"></header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">Handcrafted &bull; Fresh &bull; Cold</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Scoop</span></span>
+        <span class="line"><span>the <em>Joy.</em></span></span>
+      </h1>
+      <p class="hero-sub">Creamy swirls, crunchy cones and real fruit in every bite. Scroll down and taste the colors.</p>
+      <div class="hero-cta">
+        <a href="flavors.html" class="btn">Buy Now</a>
+        <a href="about.html" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="orbit" id="orbit"></div>
+      <svg class="icecream" viewBox="0 0 300 520" aria-label="Ice cream cone with three scoops and a cherry">
+        <defs>
+          <linearGradient id="coneG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9993f"/><stop offset=".5" stop-color="#f0b960"/><stop offset="1" stop-color="#c9842c"/></linearGradient>
+          <pattern id="waffle" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H24M0 0V24" stroke="#a8691f" stroke-width="2.5" opacity=".7"/></pattern>
+          <radialGradient id="vanG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f1d9a8"/></radialGradient>
+          <radialGradient id="strG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb3c7"/><stop offset="1" stop-color="#ee4f81"/></radialGradient>
+          <radialGradient id="choG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8a5238"/><stop offset="1" stop-color="#4a2616"/></radialGradient>
+          <radialGradient id="cheG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff5470"/><stop offset="1" stop-color="#a50f2c"/></radialGradient>
+        </defs>
+        <ellipse cx="150" cy="512" rx="70" ry="8" fill="#000" opacity=".25"/>
+        <g id="cone">
+          <path d="M62 268H238L150 510Z" fill="url(#coneG)"/>
+          <path d="M62 268H238L150 510Z" fill="url(#waffle)"/>
+          <rect x="52" y="258" width="196" height="22" rx="11" fill="#e3a54a"/>
+        </g>
+        <g id="scoop1">
+          <rect x="82" y="232" width="22" height="48" rx="11" fill="#f1d9a8"/>
+          <rect x="190" y="236" width="24" height="40" rx="12" fill="#f1d9a8"/>
+          <circle cx="150" cy="226" r="82" fill="url(#vanG)"/>
+        </g>
+        <g id="scoop2">
+          <rect x="98" y="168" width="20" height="40" rx="10" fill="#ee4f81"/>
+          <rect x="176" y="172" width="22" height="34" rx="11" fill="#ee4f81"/>
+          <circle cx="150" cy="158" r="68" fill="url(#strG)"/>
+        </g>
+        <g id="scoop3">
+          <circle cx="150" cy="100" r="56" fill="url(#choG)"/>
+          <path d="M104 92c14 16 24-4 36 10s24-10 34 8 20-6 24 4" stroke="#fff0d6" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
+          <g fill="#ffd166"><rect x="120" y="70" width="5" height="14" rx="2.5" transform="rotate(30 122 77)"/><rect x="172" y="66" width="5" height="14" rx="2.5" transform="rotate(-40 174 73)"/></g>
+          <g fill="#7fe0c3"><rect x="148" y="60" width="5" height="14" rx="2.5" transform="rotate(10 150 67)"/><rect x="190" y="96" width="5" height="14" rx="2.5" transform="rotate(60 192 103)"/></g>
+        </g>
+        <g id="cherry">
+          <path d="M150 50C152 30 160 16 176 10" stroke="#4f8f2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="150" cy="58" r="17" fill="url(#cheG)"/>
+          <circle cx="144" cy="52" r="4" fill="#fff" opacity=".5"/>
+        </g>
+      </svg>
+      <p class="grab-hint">&#9995; Grab the fruits and play with them</p>
+    </div>
+    <div class="scroll-hint"><span></span>Scroll</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Strawberry</span><span>&#10033;</span><span>Chocolate</span><span>&#10033;</span><span>Vanilla</span><span>&#10033;</span><span>Cherry</span><span>&#10033;</span><span>Cookies &amp; Cream</span><span>&#10033;</span>
+      <span>Strawberry</span><span>&#10033;</span><span>Chocolate</span><span>&#10033;</span><span>Vanilla</span><span>&#10033;</span><span>Cherry</span><span>&#10033;</span><span>Cookies &amp; Cream</span><span>&#10033;</span>
+    </div>
+  </div>
+  <svg class="drip drip-after" data-fill="#ff5c8a" aria-hidden="true"></svg>
+
+  <!-- Ek screen, ek flavor (JS bharta hai, data js/data.js se) -->
+  <section class="fs" id="flavorStage" aria-label="Featured flavors"></section>
+
+  <!-- Flavor of the Month + countdown (JS bharta hai) -->
+  <section class="special" id="special" aria-label="Flavor of the month"></section>
+
+  <!-- Flavor Finder quiz -->
+  <section class="quiz" id="quiz">
+    <div class="section-head reveal"><p class="eyebrow">Flavor Finder</p><h2>Find your <em>perfect</em> scoop</h2></div>
+    <div class="quiz-card" id="quizCard"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="section-head reveal">
+      <p class="eyebrow">Why Scoopia</p>
+      <h2>Made with <em>love</em>, served cold</h2>
+    </div>
+    <div class="feature-grid stagger">
+      <div class="feature"><span>&#127827;</span><h3>Real Fruit</h3><p>Ripe fruit and rich cocoa, not just flavoring.</p></div>
+      <div class="feature"><span>&#129379;</span><h3>Fresh Batches</h3><p>Small batches so every scoop tastes fresh.</p></div>
+      <div class="feature"><span>&#128757;</span><h3>Quick Delivery</h3><p>Packed cold and delivered to your door.</p></div>
+      <div class="feature"><span>&#127881;</span><h3>Party Ready</h3><p>Boxes for birthdays, family gatherings and offices.</p></div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="section-head reveal"><p class="eyebrow">Happy Customers</p><h2>Loved by <em>sweet</em> people</h2></div>
+    <div class="rv-track" id="rvTrack"></div>
+    <div class="rv-ctrl"><button id="rvPrev" aria-label="Previous">&larr;</button><div class="rv-dots" id="rvDots"></div><button id="rvNext" aria-label="Next">&rarr;</button></div>
+  </section>
+
+  <!-- Build teaser -->
+  <section class="teaser">
+    <div class="tz-in">
+      <div class="tz-text reveal">
+        <p class="eyebrow">Create</p>
+        <h2>Make your own <em>ice cream</em></h2>
+        <p>Choose a cone or cup, stack up to three scoops, pour a sauce and add toppings. Watch it come to life, then order it.</p>
+        <a href="build.html" class="btn">Make Yours</a>
+      </div>
+      <div class="tz-img reveal"><img src="images/ice27.jpg" alt="Colorful ice cream with a splash" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- Photo strip -->
+  <section class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <img src="images/ice05.jpg" alt=""><img src="images/ice24.jpg" alt=""><img src="images/ice07.jpg" alt=""><img src="images/ice17.jpg" alt="">
+      <img src="images/ice06.jpg" alt=""><img src="images/ice21.jpg" alt=""><img src="images/ice20.jpg" alt=""><img src="images/ice19.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="cta-in reveal">
+      <h2>Ready for your <em>first scoop?</em></h2>
+      <p>Pick your flavors, add to cart and send the order on WhatsApp.</p>
+      <a href="flavors.html" class="btn btn-light">Buy Now</a>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

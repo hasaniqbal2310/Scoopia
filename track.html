@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track your order | Scoopia</title>
+  <meta name="description" content="Track your Scoopia order with your order number and phone number.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading" data-page="track">
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <svg viewBox="0 0 120 200" width="120" aria-hidden="true">
+      <path d="M26 96 L94 96 L60 192Z" fill="#e0a458"/>
+      <circle class="ls" cx="60" cy="86" r="30" fill="#fff0d6"/>
+      <circle class="ls" cx="60" cy="56" r="26" fill="#ff7aa0"/>
+      <circle class="ls" cx="60" cy="30" r="21" fill="#6b3a24"/>
+    </svg>
+    <p>Scooping happiness...</p>
+  </div>
+
+  <header id="site-header"></header>
+
+  <section class="page-hero">
+    <div class="sprinkles"></div>
+    <p class="eyebrow">Track</p>
+    <h1>Where is my <em>order?</em></h1>
+    <p>Enter your order number and the phone number you used.</p>
+  </section>
+
+  <section class="trackpage">
+    <div class="tk-wrap">
+      <form class="tk-form" id="trackForm">
+        <label>Order number<input name="no" inputmode="numeric" placeholder="e.g. 1042 or SC-1042" required></label>
+        <label>Phone number<input name="phone" type="tel" placeholder="The phone you ordered with" required></label>
+        <button class="btn" type="submit">Track order</button>
+      </form>
+      <div id="trackResult"></div>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

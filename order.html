@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order | Scoopia</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Scoopia order details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading" data-page="order">
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <svg viewBox="0 0 120 200" width="120" aria-hidden="true">
+      <path d="M26 96 L94 96 L60 192Z" fill="#e0a458"/>
+      <circle class="ls" cx="60" cy="86" r="30" fill="#fff0d6"/>
+      <circle class="ls" cx="60" cy="56" r="26" fill="#ff7aa0"/>
+      <circle class="ls" cx="60" cy="30" r="21" fill="#6b3a24"/>
+    </svg>
+    <p>Scooping happiness...</p>
+  </div>
+
+  <header id="site-header"></header>
+
+  <section class="page-hero">
+    <div class="sprinkles"></div>
+    <p class="eyebrow">Order</p>
+    <h1>The <em>creation</em></h1>
+    <p>This is exactly what the customer ordered.</p>
+  </section>
+
+  <section class="orderview">
+    <div class="ov-wrap" id="orderView"><p class="ov-msg">Loading the order...</p></div>
+  </section>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

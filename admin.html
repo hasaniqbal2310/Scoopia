@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Scoopia Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- Login -->
+  <main class="login" id="login">
+    <form class="login-card" id="loginForm">
+      <div class="logo">Scoopia <span>&#127846;</span></div>
+      <h1>Admin login</h1>
+      <p class="muted">Only the shop owner can log in here.</p>
+      <label>Email<input type="email" id="lEmail" required autocomplete="username"></label>
+      <label>Password<input type="password" id="lPass" required autocomplete="current-password"></label>
+      <button class="btn" type="submit" id="lBtn">Log in</button>
+      <p class="msg" id="lMsg" role="alert"></p>
+    </form>
+  </main>
+
+  <!-- App -->
+  <div id="app" hidden>
+    <header class="head">
+      <div class="logo">Scoopia <span>Admin</span></div>
+      <nav class="tabs" id="tabs">
+        <button data-tab="orders" class="on">Orders <b id="newCount" hidden>0</b></button>
+        <button data-tab="flavors">Flavors</button>
+        <button data-tab="builder">Builder</button>
+        <button data-tab="offers">Offers</button>
+        <button data-tab="settings">Settings</button>
+        <button data-tab="special">Special</button>
+      </nav>
+      <div class="head-r"><a href="index.html" target="_blank" class="link">View site</a><button class="btn-ghost" id="logout">Log out</button></div>
+    </header>
+    <main class="view" id="view"></main>
+  </div>
+
+  <div class="modal" id="modal" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

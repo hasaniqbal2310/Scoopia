@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make Your Own Ice Cream | Scoopia</title>
+  <meta name="description" content="Make your own ice cream at Scoopia: choose a cone or cup, up to three scoops, a sauce and toppings, then order it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading" data-page="build">
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <svg viewBox="0 0 120 200" width="120" aria-hidden="true">
+      <path d="M26 96 L94 96 L60 192Z" fill="#e0a458"/>
+      <circle class="ls" cx="60" cy="86" r="30" fill="#fff0d6"/>
+      <circle class="ls" cx="60" cy="56" r="26" fill="#ff7aa0"/>
+      <circle class="ls" cx="60" cy="30" r="21" fill="#6b3a24"/>
+    </svg>
+    <p>Scooping happiness...</p>
+  </div>
+
+  <header id="site-header"></header>
+
+  <section class="page-hero">
+    <div class="sprinkles"></div>
+    <p class="eyebrow">Create</p>
+    <h1>Make your own <em>ice cream</em></h1>
+    <p>Pick your base, scoops, sauce and toppings, and watch it come to life.</p>
+  </section>
+
+  <section class="builder">
+    <div class="bd-grid">
+      <div class="bd-preview">
+        <div class="bd-stage" id="bdStage">
+          <div class="bd-fit" id="bdFit"><div class="bd-shadow"></div><div class="bd-world" id="bdWorld"></div></div>
+          <p class="bd-hint" id="bdHint">Pick your first scoop</p>
+        </div>
+        <div class="bd-meta">
+          <div><small>Your creation</small><div class="bd-name" id="bdName">My Creation</div></div>
+          <div class="bd-price"><small>Total</small><strong id="bdTotal">Rs 0</strong></div>
+        </div>
+      </div>
+      <div class="bd-panel">
+        <div class="bd-top">
+          <p class="eyebrow">Popular builds</p>
+          <div class="bd-recipes" id="bdRecipes"></div>
+          <button class="link-btn" id="bdSurprise">&#127922; Surprise me</button>
+        </div>
+        <div class="bd-progress"><div class="bd-bar" id="bdBar"></div></div>
+        <div class="bd-tabs" id="bdTabs"></div>
+        <div class="bd-body" id="bdBody"></div>
+        <div class="bd-nav"><button class="btn btn-ghost-dark" id="bdBack">Back</button><button class="btn" id="bdNext">Next</button></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
