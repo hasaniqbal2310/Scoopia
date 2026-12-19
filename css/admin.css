@@ -115,3 +115,11 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 fieldset { border: 1.5px solid var(--line); border-radius: 14px; padding: .9rem 1rem 1rem; display: grid; gap: .7rem; }
 legend { font-weight: 700; padding: 0 .4rem; }
 .stack { display: grid; gap: 1rem; max-width: 640px; }
+
+/* mobile: tabs side se scroll hon, page chaura na ho */
+.tabs { overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: none; white-space: nowrap; }
+body { overflow-x: hidden; }
+.ord-act > *, .ord-top, .ord-who { min-width: 0; }
+@media (max-width: 640px) { .ord-act .btn, .ord-act .btn-ghost, .ord-act .btn-danger { flex: 1 1 auto; text-align: center; } .ord-act select { width: 100%; } }
